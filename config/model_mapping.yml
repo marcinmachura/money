@@ -1,0 +1,15 @@
+# Model Mapping Configuration
+# Assigns a specific LLM model to each agent persona.
+# Useful when running a mix of local models (e.g. fast small model for Peter,
+# larger reasoning model for John Tuld's final decision).
+
+# Fallback model used when a persona has no explicit mapping
+default: "llama3.1:8b"
+
+# Per-persona model overrides
+# Key must match the filename in personas/ (without .txt)
+personas:
+  peter_sullivan: "llama3.1:8b"    
+  jared_cohen: "qwen3:8b"       
+  sam_rogers: "qwen3:8b"        
+  john_tuld: "phi4:latest"         

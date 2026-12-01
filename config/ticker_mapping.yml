@@ -1,0 +1,136 @@
+global:
+  ABBN:
+    - ABBN.SW
+  ALE:
+    - ALE.WA
+  BRK.B:
+    - BRK-B
+  BRKB:
+    - BRK-B
+  BT/A:
+    - BT-A.L
+  CFD:NATGAS:
+    - NG=F
+  CFD:PALLADIUM:
+    - PA=F
+  CFD:PLATINIUM:
+    - PL=F
+  CZG:
+    - CZG.PR
+  ENGI:
+    - ENGI.PA
+  ENL:
+    - ENEL.MI
+  ENX:
+    - ENX.PA
+  EUNK:
+    - EUNK.DE
+  EXH1:
+    - EXH1.DE
+  GOOGC:
+    - GOOG
+  GPS:
+    - GAP
+  IBCJ:
+    - IBCJ.DE
+  IPOL:
+    - IPOL.L
+  KER:
+    - KER.WA
+  LISN:
+    - LISN.SW
+  LPP:
+    - LPP.WA
+  LYXIB:
+    - LYXIB.MC
+  MBK:
+    - MBK.WA
+  R3NK:
+    - R3NK.DE
+  RHMG:
+    - RHM.DE
+  RMS:
+    - RMS.PA
+  SMSN.UK:
+    - SMSN.IL
+    - SMSN.L
+    - SMSD.L
+  TA:
+    - TA.TO
+  TKA:
+    - TKA.DE
+  TKMS:
+    - TKMS.DE
+  TOR:
+    - TOR.WA
+  XTB:
+    - XTB.WA
+
+brokers:
+  freetrade:
+    GPS:
+      - GAP
+    ROO:
+      - ROO.L
+      - ROO
+
+manual_prices:
+  brokers:
+    freetrade:
+      ROO:
+        price_gbp: 1.79
+        note: "Deliveroo acquired; use final cash consideration per share instead of live market quote."
+  212:
+    ABBN:
+      - ABBN.SW
+    BT/A:
+      - BT-A.L
+    ENGI:
+      - ENGI.PA
+    ENL:
+      - ENEL.MI
+    ENX:
+      - ENX.PA
+    EUNK:
+      - EUNK.DE
+    EXH1:
+      - EXH1.DE
+    LISN:
+      - LISN.SW
+    R3NK:
+      - R3NK.DE
+    RMS:
+      - RMS.PA
+    TA:
+      - TA.TO
+    TKA:
+      - TKA.DE
+    TKMS:
+      - TKMS.DE
+  trading212:
+    ABBN:
+      - ABBN.SW
+    BT/A:
+      - BT-A.L
+    ENGI:
+      - ENGI.PA
+    ENL:
+      - ENEL.MI
+    ENX:
+      - ENX.PA
+    EUNK:
+      - EUNK.DE
+    EXH1:
+      - EXH1.DE
+    LISN:
+      - LISN.SW
+    R3NK:
+      - R3NK.DE
+    RMS:
+      - RMS.PA
+    TA:
+      - TA.TO
+    TKA:
+      - TKA.DE
+    TKMS:
+      - TKMS.DE

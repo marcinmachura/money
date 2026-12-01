@@ -1,0 +1,16 @@
+# === Agent bootstrap — read ALL of these before touching any code ===
+# 1. Full project context (architecture, roadmap, lessons learned):
+#    docs/generated/stateOfTheUnion.md
+# 2. Prioritised execution plan:
+#    docs/generated/plan.md
+# 3. Detailed implementation steps:
+#    docs/generated/implementation_plan.md
+# 4. Mandatory coding standards (enforce strictly):
+#    docs/llm/CODING_STYLE.md
+# 5. Human backlog:
+#    docs/user/TODO.txt
+# A consolidated summary of all the above is also available in CLAUDE.md (repo root).
+
+Zawsze i bezwzględnie przestrzegaj standardów oraz zasad architektury zdefiniowanych w pliku: docs/llm/CODING_STYLE.md
+Przed jakąkolwiek zmianą w kodzie przeczytaj: docs/generated/stateOfTheUnion.md, docs/generated/plan.md, docs/generated/implementation_plan.md
+W środowisku do dewelopmentu zawsze opieraj się na pliku `money.yml` (uruchom środowisko Conda o nazwie `money`).

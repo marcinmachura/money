@@ -1,0 +1,31 @@
+to jest lista TODO dla mnie (człowieka)
+
+B. kwestia agentów:
+1. brakuje tam jakies Sary Robertson robiącej analize fundamentalną/budują modele
+2. eric dale
+3. chyba trzeba im troche zboostowac prompty bo na razie są zbyt spolegliwi
+4. w ogóle wg mnie na razie oni są tacy pozbawieni celu. Wygląda i działa to fajnie, ale robi wrażenie jakby nie zmierzało to do sesnowneog końca
+
+C. Drobne problemy z CFD, np BOEI i złoto maja zle naliczone stawki (ujemne?)
+
+
+
+E. Przetestowac z modelami publicznymi
+a) z google już działa ale nie używamy GoogleSearch
+b) przydałoby przetestować scenariusz dla DARE.US
+
+F. Przygotować kilka scenariuszy
+
+G. Porządkowani narzędzi
+1. Board Room Simulator 
+2. broker data parser
+3. portfolio snapshot generator (te dane mozna potem wrzucic do perplexity)
+4. capital gain tax calculator
+5. jakis taki bloomberg terminal (btw ktos chyba to zrobił)
+
+H: inne pomysły
+1. analiza techniczna jako MCP
+2. analiza fundamentalna jako sub-agent / MCP
+
+
+

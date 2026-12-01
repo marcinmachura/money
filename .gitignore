@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Private data & cache
+/portfolio/
+/private/
+/private-temp
+/data
+/scratch
+/logs
+
+cache.json
+
+# Config files with potential keys
+# Ignoring everything in config except structural yaml or mapping that doesn't have keys. 
+# Better yet, let's explicitly ignore the llm_endpoint since it can have keys.
+/config/llm_endpoint.yml
+
+# Agent files that might contain local states
+.claude/
+CLAUDE_CODE.md

@@ -1,0 +1,13 @@
+manual_splits:
+  US11135F1012:
+    - effective_date: 2024-07-15
+      ratio: 10
+      note: Broadcom 10-for-1 stock split
+  US5128073062:
+    - effective_date: 2024-10-03
+      ratio: 10
+      note: Lam Research 10-for-1 stock split
+  XS2734938835:
+    - effective_date: 2024-06-24
+      ratio: 8
+      note: Inferred 3LVP share split from 212 quantity/result cross-validation
